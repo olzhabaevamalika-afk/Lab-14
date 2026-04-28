@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/app/page.module.css"],"sourcesContent":["/* -----------------------------------------------------------------------\n   Main chat page layout\n   Uses a column flex container that fills the viewport height.\n----------------------------------------------------------------------- */\n\n.container {\n  display: flex;\n  flex-direction: column;\n  height: 100vh;          /* fill the full viewport */\n  max-width: 800px;\n  margin: 0 auto;\n  background: var(--color-surface);\n  box-shadow: 0 0 24px rgba(0, 0, 0, 0.08);\n}\n\n/* ---- Header ---- */\n.header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 14px 20px;\n  border-bottom: 1px solid var(--color-border);\n  background: var(--color-surface);\n  /* stays visible when the message list scrolls */\n  flex-shrink: 0;\n}\n\n.title {\n  font-size: 18px;\n  font-weight: 700;\n  color: var(--color-text);\n}\n\n/* Connection status indicator */\n.statusOnline {\n  font-size: 13px;\n  color: #22c55e;   /* green */\n  font-weight: 500;\n}\n\n.statusOffline {\n  font-size: 13px;\n  color: var(--color-danger);\n  font-weight: 500;\n}\n"],"names":[],"mappings":"AAKA;;;;;;;;;;AAWA;;;;;;;;;;AAWA;;;;;;AAOA;;;;;;AAMA"}}]
+}

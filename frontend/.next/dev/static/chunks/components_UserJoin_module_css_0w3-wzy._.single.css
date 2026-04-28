@@ -1,0 +1,81 @@
+/* [project]/components/UserJoin.module.css [app-client] (css) */
+.UserJoin-module__0Y7MMq__overlay {
+  z-index: 100;
+  background: #00000073;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  position: fixed;
+  inset: 0;
+}
+
+.UserJoin-module__0Y7MMq__card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  width: 100%;
+  max-width: 380px;
+  padding: 36px 32px;
+  box-shadow: 0 8px 32px #0000002e;
+}
+
+.UserJoin-module__0Y7MMq__title {
+  text-align: center;
+  margin-bottom: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.UserJoin-module__0Y7MMq__subtitle {
+  color: var(--color-text-muted);
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.UserJoin-module__0Y7MMq__form {
+  flex-direction: column;
+  gap: 14px;
+  display: flex;
+}
+
+.UserJoin-module__0Y7MMq__input {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  outline: none;
+  padding: 10px 14px;
+  font-size: 15px;
+  transition: border-color .15s;
+}
+
+.UserJoin-module__0Y7MMq__input:focus {
+  border-color: var(--color-primary);
+}
+
+.UserJoin-module__0Y7MMq__button {
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  border: none;
+  padding: 11px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background .15s;
+}
+
+.UserJoin-module__0Y7MMq__button:hover {
+  background: var(--color-primary-dk);
+}
+
+.UserJoin-module__0Y7MMq__button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.UserJoin-module__0Y7MMq__error {
+  color: var(--color-danger);
+  text-align: center;
+  font-size: 13px;
+}
+
+/*# sourceMappingURL=components_UserJoin_module_css_0w3-wzy._.single.css.map*/

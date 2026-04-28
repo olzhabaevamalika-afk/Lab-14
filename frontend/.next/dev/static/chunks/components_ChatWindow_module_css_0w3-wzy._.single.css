@@ -1,0 +1,77 @@
+/* [project]/components/ChatWindow.module.css [app-client] (css) */
+.ChatWindow-module__ZqOeVW__window {
+  background: var(--color-bg);
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+  padding: 16px 20px;
+  display: flex;
+  overflow-y: auto;
+}
+
+.ChatWindow-module__ZqOeVW__empty {
+  color: var(--color-text-muted);
+  text-align: center;
+  margin: auto;
+  font-size: 14px;
+}
+
+.ChatWindow-module__ZqOeVW__system {
+  text-align: center;
+  color: var(--color-system);
+  padding: 2px 0;
+  font-size: 12px;
+}
+
+.ChatWindow-module__ZqOeVW__messageRow {
+  flex-direction: column;
+  max-width: 70%;
+  display: flex;
+}
+
+.ChatWindow-module__ZqOeVW__messageRowOwn {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+.ChatWindow-module__ZqOeVW__messageRowOther {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+.ChatWindow-module__ZqOeVW__sender {
+  color: var(--color-text-muted);
+  margin-bottom: 3px;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ChatWindow-module__ZqOeVW__bubble {
+  border-radius: var(--radius-lg);
+  word-break: break-word;
+  padding: 9px 14px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.ChatWindow-module__ZqOeVW__bubbleOwn {
+  background: var(--color-bubble-own);
+  color: #fff;
+  border-bottom-right-radius: var(--radius-sm);
+}
+
+.ChatWindow-module__ZqOeVW__bubbleOther {
+  background: var(--color-bubble-other);
+  color: var(--color-text);
+  border-bottom-left-radius: var(--radius-sm);
+}
+
+.ChatWindow-module__ZqOeVW__timestamp {
+  color: var(--color-text-muted);
+  margin-top: 3px;
+  padding: 0 4px;
+  font-size: 10px;
+}
+
+/*# sourceMappingURL=components_ChatWindow_module_css_0w3-wzy._.single.css.map*/

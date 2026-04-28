@@ -1,0 +1,68 @@
+/* [project]/components/MessageInput.module.css [app-client] (css) */
+.MessageInput-module__WsJeZq__bar {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  flex-shrink: 0;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  display: flex;
+}
+
+.MessageInput-module__WsJeZq__input {
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  resize: none;
+  outline: none;
+  flex: 1;
+  max-height: 80px;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.4;
+  transition: border-color .15s;
+  overflow-y: auto;
+}
+
+.MessageInput-module__WsJeZq__input:focus {
+  border-color: var(--color-primary);
+}
+
+.MessageInput-module__WsJeZq__input:disabled {
+  background: var(--color-bg);
+  cursor: not-allowed;
+}
+
+.MessageInput-module__WsJeZq__sendBtn {
+  background: var(--color-primary);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  transition: background .15s, transform .1s;
+  display: flex;
+}
+
+.MessageInput-module__WsJeZq__sendBtn:hover:not(:disabled) {
+  background: var(--color-primary-dk);
+  transform: scale(1.05);
+}
+
+.MessageInput-module__WsJeZq__sendBtn:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.MessageInput-module__WsJeZq__sendIcon {
+  fill: currentColor;
+  width: 18px;
+  height: 18px;
+}
+
+/*# sourceMappingURL=components_MessageInput_module_css_0w3-wzy._.single.css.map*/

@@ -1,0 +1,48 @@
+/* -----------------------------------------------------------------------
+   Global reset & base styles
+   No framework — plain CSS only.
+----------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Colour palette */
+  --color-bg:          #f0f2f5;
+  --color-surface:     #ffffff;
+  --color-border:      #dde1e7;
+  --color-primary:     #4f7cff;
+  --color-primary-dk:  #3a63e0;
+  --color-text:        #1c1e21;
+  --color-text-muted:  #65676b;
+  --color-bubble-own:  #4f7cff;
+  --color-bubble-other:#e4e6eb;
+  --color-system:      #65676b;
+  --color-danger:      #fa3e3e;
+
+  /* Spacing */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Give the Next.js root div full height so flex layouts work */
+#__next {
+  height: 100%;
+}

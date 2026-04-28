@@ -1,0 +1,91 @@
+/* -----------------------------------------------------------------------
+   ChatWindow — scrollable message list
+----------------------------------------------------------------------- */
+
+/* Takes all remaining vertical space between the header and input bar */
+.window {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: var(--color-bg);
+}
+
+/* Shown when there are no messages yet */
+.empty {
+  margin: auto;
+  color: var(--color-text-muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ---- System message (join / leave) ---- */
+.system {
+  text-align: center;
+  font-size: 12px;
+  color: var(--color-system);
+  padding: 2px 0;
+}
+
+/* ---- Chat message row ---- */
+
+/* Wrapper that controls left/right alignment of the bubble */
+.messageRow {
+  display: flex;
+  flex-direction: column;
+  max-width: 70%;
+}
+
+/* Own messages float to the right */
+.messageRowOwn {
+  align-self: flex-end;
+  align-items: flex-end;
+}
+
+/* Other people's messages float to the left */
+.messageRowOther {
+  align-self: flex-start;
+  align-items: flex-start;
+}
+
+/* Sender label above the bubble */
+.sender {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 3px;
+  padding: 0 4px;
+}
+
+/* The actual text bubble */
+.bubble {
+  padding: 9px 14px;
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: break-word;
+}
+
+/* Own bubble — primary-coloured with white text */
+.bubbleOwn {
+  background: var(--color-bubble-own);
+  color: #ffffff;
+  border-bottom-right-radius: var(--radius-sm);
+}
+
+/* Other bubble — light grey */
+.bubbleOther {
+  background: var(--color-bubble-other);
+  color: var(--color-text);
+  border-bottom-left-radius: var(--radius-sm);
+}
+
+/* Timestamp below the bubble */
+.timestamp {
+  font-size: 10px;
+  color: var(--color-text-muted);
+  margin-top: 3px;
+  padding: 0 4px;
+}

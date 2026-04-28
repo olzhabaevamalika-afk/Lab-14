@@ -1,0 +1,45 @@
+/* -----------------------------------------------------------------------
+   Main chat page layout
+   Uses a column flex container that fills the viewport height.
+----------------------------------------------------------------------- */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;          /* fill the full viewport */
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--color-surface);
+  box-shadow: 0 0 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ---- Header ---- */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  /* stays visible when the message list scrolls */
+  flex-shrink: 0;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+/* Connection status indicator */
+.statusOnline {
+  font-size: 13px;
+  color: #22c55e;   /* green */
+  font-weight: 500;
+}
+
+.statusOffline {
+  font-size: 13px;
+  color: var(--color-danger);
+  font-weight: 500;
+}

@@ -1,0 +1,72 @@
+/* -----------------------------------------------------------------------
+   MessageInput — composer bar fixed to the bottom of the chat container
+----------------------------------------------------------------------- */
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+  /* Prevents the bar from shrinking when the message list is long */
+  flex-shrink: 0;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 14px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  outline: none;
+  resize: none;
+  line-height: 1.4;
+  font-family: inherit;
+  transition: border-color 0.15s;
+  /* Prevent the textarea from growing beyond 3 lines */
+  max-height: 80px;
+  overflow-y: auto;
+}
+
+.input:focus {
+  border-color: var(--color-primary);
+}
+
+.input:disabled {
+  background: var(--color-bg);
+  cursor: not-allowed;
+}
+
+.sendBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background 0.15s, transform 0.1s;
+}
+
+.sendBtn:hover:not(:disabled) {
+  background: var(--color-primary-dk);
+  transform: scale(1.05);
+}
+
+.sendBtn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Simple SVG arrow icon inside the button */
+.sendIcon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
